@@ -1,0 +1,22 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter autosaves
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+
+# Saved models
+*.keras
+*.weights.h5
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Built from the dataset
+vocabulary.json
