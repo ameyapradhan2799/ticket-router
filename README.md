@@ -1,6 +1,6 @@
 # Customer Support Ticket Router
 
-One model read a ticket's subject and description and predicts **Priority (Low, Medium, High)** and **Department (Billing, Tech Support Sales)**
+Read a ticket's subject and description and predicts **Priority (Low, Medium, High)** and **Department (Billing, Tech Support Sales)**
 
 | Output     | Classes                      | Activation | Loss                             |
 |------------|------------------------------|------------|----------------------------------|
